@@ -74,7 +74,7 @@ $$T(p) = \frac{W}{p} + T_\infty$$
 	- see [[Message Passing Interface (MPI)]]
 	- is by a factor of $\Theta(log\ p)$ faster then BSP*
 
-## MapReduce
+## Map Reduce
 
 ![[Pasted image 20241029092252.png |400]]
 - $\mu$ and $\rho$ are programable
