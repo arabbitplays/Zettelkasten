@@ -19,7 +19,7 @@
 ---
 
 Origin: 
-References: 
+References: [[Map Reduce]]
 Tags: 
 Created: 08.12.2026
 

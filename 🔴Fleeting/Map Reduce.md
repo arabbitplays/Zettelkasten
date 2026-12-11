@@ -42,6 +42,6 @@
 
 Origin: http://nil.csail.mit.edu/6.824/2020/papers/mapreduce.pdf - MapReduce: Simplified Data Processing on Large Clusters by Jeffrey Dean and Sanjay Ghemawa
 References: 
-Tags: 
+Tags: #Paper
 Created: 08.12.2026
 
