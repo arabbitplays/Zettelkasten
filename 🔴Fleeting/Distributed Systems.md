@@ -12,14 +12,15 @@
 	- With many computers, rare failure cases get way more likely -> something is always broken
 	- Availability - continuing to provide a service, even when something goes wrong
 	- Recoverability - when somthing breaks and it is repaired, the service can continue as if nothing happens
-- Consistency
+- [[Consistency]] 
 	- What does it mean to call operations like put and get - not clear under replication, caching, etc
 	- weak or strong consistency - strong is most of the time very expensive to implement
+- Example Systems: [[Map Reduce]], [[The Google File System]]
 
 ---
 
 Origin: 
-References: [[Map Reduce]]
+References: [[Consistency]], [[Parallel Computing Index]]
 Tags: 
 Created: 08.12.2026
 
